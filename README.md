@@ -159,6 +159,3 @@ SET sql_safe_updates = 1;
 
 
 ```
-
-## Limitations
-Queries are presented as course exercises; results have not been independently reproduced here. Employee table modifications are separate practice exercises and should not be run against production data.
